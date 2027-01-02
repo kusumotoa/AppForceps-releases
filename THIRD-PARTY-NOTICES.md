@@ -3,7 +3,7 @@
 AppForceps は以下のオープンソースソフトウェアを直接利用しています。
 This application directly depends on the following open source software.
 
-(Rust direct dependencies: 44, npm runtime dependencies: 17)
+(Rust direct dependencies: 45, npm runtime dependencies: 17)
 
 ## Rust (Cargo) Dependencies
 
@@ -41,6 +41,7 @@ This application directly depends on the following open source software.
 | clap | 4.6.10 | MIT OR Apache-2.0 | https://github.com/clap-rs/clap |
 | sha2 | 0.11.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
 | regex | 1.13.2 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex |
+| icu_normalizer | 2.2.0 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
 | lzfse_rust | 0.2.1 | MIT OR Apache-2.0 | https://github.com/shampoofactory/lzfse_rust |
 | astc-decode | 0.3.1 | Apache-2.0 | https://github.com/wwylele/astc-decode |
 | image | 0.25.10 | MIT OR Apache-2.0 | https://github.com/image-rs/image |
